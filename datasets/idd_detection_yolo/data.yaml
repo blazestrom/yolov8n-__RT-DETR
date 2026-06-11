@@ -1,0 +1,18 @@
+path: C:/Users/piyus/OneDrive/Desktop/mi/neoai/datasets/idd_detection_yolo
+
+train: images/train
+val: images/val
+
+nc: 10
+
+names:
+  0: person
+  1: rider
+  2: car
+  3: truck
+  4: bus
+  5: motorcycle
+  6: bicycle
+  7: autorickshaw
+  8: traffic_sign
+  9: animal

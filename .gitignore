@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+negotiateai-env/
+
+# Dataset
+datasets/idd_detection_yolo/images/
+datasets/idd_detection_yolo/labels/
+IDD_Detection/
+
+# Training outputs
+runs/
+
+# Model weights
+*.pt
+
+# VS Code
+.vscode/
