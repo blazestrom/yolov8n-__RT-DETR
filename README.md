@@ -128,3 +128,5 @@ Initial validation metrics:
 | mAP50-95  | 0.217 |
 
 The model was successfully validated on real-world Indian road videos.
+<img width="1688" height="821" alt="new" src="https://github.com/user-attachments/assets/47aafea2-ecb1-4c1a-a387-00a9c8e09dd5" />
+
